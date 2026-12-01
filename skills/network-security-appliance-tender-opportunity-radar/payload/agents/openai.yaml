@@ -1,0 +1,19 @@
+display_name: "网络安全设备招投标商机雷达"
+display_name_en: "Network Security Appliance Tender Radar"
+short_description: "发现网络安全设备采购商机，核验设备品目、型号规格、授权许可与供货安装条款"
+description: "查询以网络安全设备为标的的招标公告、中标（成交）结果、采购意向与变更澄清，覆盖边界防护设备（防火墙与下一代防火墙、Web 应用防火墙、入侵检测与防御、抗 DDoS、VPN 与零信任网关、安全网关与网闸、上网行为管理）、审计与运维管控设备（堡垒机、运维审计、日志审计、数据库审计、数据库防火墙）、检测与防护设备（漏洞扫描、配置核查、网页防篡改、终端安全与主机防护、数据防泄漏、态势感知设备），以及安全设备供货、安装调试与验收交付。按项目类别、地区、时间、金额、采购人和企业筛选，输出项目清单、关键字段、公告原文链接与核验状态；默认全国近30天第1页，分析默认近6个月采样。设备品目、型号规格、数量、性能指标、授权与许可、部署方式、供货与安装调试、验收与质保一律以公告原文为准，不预设品牌型号与参数，不评价防护能力与检出效果，不代为选型、报价或投标。"
+default_prompt: "使用 $network-security-appliance-tender-opportunity-radar 查找网络安全设备采购商机，并依据公告核验设备品目与型号规格、数量与性能指标、授权许可、供货与安装调试条款。"
+examples_zh:
+  - "查全国近30天网络安全设备采购的招标公告，先看第1页。"
+  - "核验这份招标是否写明设备品目与型号规格、数量与性能指标、授权许可、安装调试与验收要求。"
+  - "分析近6个月网络安全设备采购公告的地区分布，区分设备供货、供货含安装调试与打包项目中的设备分项，说明样本范围与限制。"
+examples_en:
+  - "Find network security appliance tenders nationwide from the last 30 days and show the first page."
+  - "Verify whether this tender states appliance categories and models, quantities and performance specs, licences, installation and acceptance requirements."
+  - "Analyze the regional distribution of appliance notices over the last six months, separating supply, supply with installation, and appliance line items inside bundled projects, and state the sample limits."
+interface:
+  display_name: "网络安全设备招投标商机雷达"
+  short_description: "发现网络安全设备采购商机，核验设备品目、型号规格、授权许可与供货安装条款"
+  icon_small: "./assets/icon.png"
+  icon_large: "./assets/icon.svg"
+  default_prompt: "使用 $network-security-appliance-tender-opportunity-radar 查找并核验网络安全设备采购商机。"
